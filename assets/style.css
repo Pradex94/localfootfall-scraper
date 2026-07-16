@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.hero-badge {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    background: rgba(212, 175, 55, 0.12);
+    color: #D4AF37;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 0.9rem;
+    border: 1px solid rgba(212, 175, 55, 0.35);
+}
+
+.hero-title {
+    font-size: 2.7rem;
+    font-weight: 800;
+    background: linear-gradient(90deg, #F4D06F 0%, #D4AF37 45%, #B8860B 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 0.2rem;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+}
+
+.hero-subtitle {
+    color: #9CA3AF;
+    font-size: 1.05rem;
+    font-weight: 500;
+    margin-bottom: 1.8rem;
+}
+
+[data-testid="stMetric"] {
+    background: linear-gradient(160deg, rgba(212,175,55,0.10), rgba(255,255,255,0.02));
+    border: 1px solid rgba(212, 175, 55, 0.20);
+    border-radius: 14px;
+    padding: 1rem 1.1rem 0.8rem 1.1rem;
+}
+
+[data-testid="stMetricLabel"] {
+    font-weight: 600;
+    opacity: 0.75;
+}
+
+[data-testid="stMetricValue"] {
+    font-weight: 800;
+}
+
+button[kind="primary"], button[kind="secondary"] {
+    border-radius: 10px !important;
+    font-weight: 700 !important;
+    transition: transform 0.15s ease, box-shadow 0.15s ease !important;
+}
+
+button[kind="primary"] {
+    background: linear-gradient(90deg, #D4AF37, #B8860B) !important;
+    color: #14110B !important;
+    border: none !important;
+    box-shadow: 0 4px 14px rgba(212, 175, 55, 0.25) !important;
+}
+
+button[kind="primary"]:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(212, 175, 55, 0.35) !important;
+}
+
+[data-testid="stDataFrame"] {
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    border-radius: 16px !important;
+}
